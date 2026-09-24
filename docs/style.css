@@ -105,7 +105,16 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 800; }
 .chips span {
   border: 1px solid var(--line); border-radius: 999px;
   padding: 0.25rem 0.8rem; font-family: var(--mono); font-size: 0.72rem; color: var(--muted);
+  display: inline-flex; align-items: center; gap: 0.4rem;
 }
+.chips i[class*="devicon-"], .skill-row i[class*="devicon-"], .tags i[class*="devicon-"], .card h3 i[class*="devicon-"] {
+  font-size: 1.05em; line-height: 1; vertical-align: middle;
+}
+/* GitHub icon is white by default in devicon font — keep it visible on dark bg */
+.devicon-github-original { color: #ece7db; }
+.skill-row span { display: inline-flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; }
+.tags span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.card h3 { display: flex; align-items: center; gap: 0.5rem; }
 
 /* SKILLS */
 .skills-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; margin-bottom: 2rem; }
